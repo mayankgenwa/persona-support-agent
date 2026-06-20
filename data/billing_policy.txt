@@ -1,0 +1,100 @@
+ADSPARKX BILLING POLICY AND FAQ
+================================
+Last updated: January 2025
+
+OVERVIEW
+--------
+This document explains how billing works on the Adsparkx platform, including payment cycles,
+accepted payment methods, refund eligibility, dispute resolution, and account suspension rules.
+
+BILLING CYCLES
+--------------
+- Monthly subscriptions are billed on the same calendar date each month (e.g., if you subscribe
+  on the 15th, your invoice is generated on the 15th of every month).
+- Annual subscriptions are billed once per year on the anniversary date of the original purchase.
+- Invoices are issued at the start of each billing period and are payable immediately.
+- All charges are in USD unless a local currency option was selected during checkout.
+
+ACCEPTED PAYMENT METHODS
+-------------------------
+- Visa, Mastercard, and American Express credit and debit cards
+- UPI (for Indian accounts)
+- Bank wire transfer (Enterprise plans only, minimum 12-month commitment)
+- PayPal (available in selected regions)
+- Prepaid credits purchased through the dashboard
+
+PLAN PRICING
+-------------
+- Starter Plan:    $29/month or $290/year (save 17%)
+- Growth Plan:     $79/month or $790/year (save 17%)
+- Enterprise Plan: Custom pricing — contact sales@adsparkx.io for a quote
+
+INVOICE GENERATION
+------------------
+- PDF invoices are emailed to the billing email address on file within 2 hours of payment.
+- All past invoices are available for download under Account > Billing > Invoice History.
+- GST-compliant invoices are available for Indian businesses. Add your GSTIN under
+  Account > Billing > Tax Information.
+
+PRORATION ON PLAN CHANGES
+---------------------------
+- Upgrades take effect immediately. The difference is prorated and charged to your card at
+  the time of upgrade.
+- Downgrades take effect at the end of the current billing period. No credit is issued for
+  the remaining days at the higher tier.
+- Switching from monthly to annual billing credits the remaining monthly days toward the
+  annual plan at the time of switch.
+
+FAILED PAYMENT HANDLING
+------------------------
+- If a payment fails, Adsparkx retries the charge after 3, 7, and 14 days automatically.
+- An email notification is sent to the account owner after each failed attempt.
+- The account is placed in a grace period during retries. All features remain accessible.
+- If payment is not received after the third retry (14 days), the account is suspended.
+- To avoid suspension, update your payment method under Account > Billing > Payment Method
+  before the final retry date.
+
+REFUND POLICY
+--------------
+- New subscribers are eligible for a full refund within 30 days of their first purchase
+  (30-day money-back guarantee).
+- After the 30-day window, monthly subscription fees are non-refundable.
+- Annual plan refunds after 30 days are issued as prorated credits to the account wallet,
+  valid for 12 months, not as cash refunds.
+- Refunds are not available for add-on services, API overages, or one-time setup fees.
+- To request a refund within the eligible window, email billing@adsparkx.io with your
+  account email, invoice number, and reason for the refund.
+
+BILLING DISPUTE RESOLUTION
+----------------------------
+- To raise a billing dispute, email billing@adsparkx.io with:
+    1. Your account email address
+    2. The invoice number(s) in question
+    3. A description of the discrepancy
+- All disputes are acknowledged within 1 business day.
+- Investigations are completed within 7 to 10 business days.
+- If the dispute is resolved in your favour, a credit or refund is processed within
+  5 additional business days.
+- Duplicate charges are refunded automatically once confirmed, within 3 business days.
+
+ACCOUNT SUSPENSION
+-------------------
+- Accounts are suspended for non-payment after the 14-day grace period following a failed payment.
+- Suspended accounts retain all data for 60 days. After 60 days, data may be permanently deleted.
+- To reactivate a suspended account, update the payment method and pay the outstanding balance
+  through the Billing portal. Reactivation is immediate.
+
+AUTO-RENEWAL POLICY
+--------------------
+- All subscriptions auto-renew by default. A renewal reminder email is sent 7 days before
+  the next billing date.
+- To cancel auto-renewal, go to Account > Billing > Subscription and click "Cancel Plan".
+  Cancellation takes effect at the end of the current billing period and all data is retained
+  until the period ends.
+
+CONTACT BILLING SUPPORT
+------------------------
+- Email: billing@adsparkx.io
+- Response time: 1 business day (Priority: 2 hours for Enterprise plans)
+- Phone: Available for Enterprise customers via the dedicated account manager line.
+- Live chat: Available Monday–Friday, 9:00 AM – 6:00 PM IST in the dashboard.
